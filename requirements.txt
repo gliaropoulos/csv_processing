@@ -1,4 +1,7 @@
 streamlit>=1.30.0
+# Starlette 1.4.0 broke Streamlit's gzip middleware (missing thread_minimum_size).
+# Remove this pin once Streamlit ships a compatible release.
+starlette>=0.46.0,<1.4.0
 pandas>=2.2.0
 chardet>=4.0.0
 openpyxl>=3.1.0
